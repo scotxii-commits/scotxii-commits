@@ -24,5 +24,4 @@ These are learning and demonstration projects. Where sample or synthetic data is
 
 ## Links
 
-- LinkedIn: https://www.linkedin.com/in/ahmed-al-qawaqza-10674036b/
 - GitHub: https://github.com/scotxii-commits
