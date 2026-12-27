@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Al-Qawaqza
+# Hi, I'm Mohammed Abdelsalam
 
 Computer Science student at ASU (expected 2027), based in Amman, Jordan. I have been programming since December 2023 and I am developing junior-level Python and web development skills through practical, self-made projects.
 
