@@ -1,28 +1,28 @@
-# Hi, I'm Mohammed Abdelsalam 👋
+# Hi, I'm Ahmed Al-Qawaqza
 
-Computer Science student (expected 2027) based in Amman, Jordan. I'm a junior Python and web developer building practical skills through learning projects and self-made samples.
+Computer Science student at ASU (expected 2027), based in Amman, Jordan. I have been programming since December 2023 and I am developing junior-level Python and web development skills through practical, self-made projects.
 
-I have recently started publishing those learning projects here on GitHub, so this profile is a work in progress as I keep learning and improving.
+I also bring experience in operations and customer service, together with Arabic–English written work and Excel/data handling. I am interested in practical automation, clear reporting, and tools that make everyday work easier to check and explain.
 
 ## Skills
 
-- Python and web development
-- Excel and data automation
-- Arabic–English work
+- Python and basic web development (HTML, CSS, JavaScript)
+- Excel, CSV handling, data cleaning, and reporting automation
+- Arabic–English written work, including reviewing and evaluating Arabic text
+- Operations, customer service, and clear written communication
 
-## Projects and samples
+## Featured projects
 
-Recent repositories on this profile include:
+- [arabic-ai-response-evaluator](https://github.com/scotxii-commits/arabic-ai-response-evaluator) — Python rubric-based evaluator for Arabic AI responses, using synthetic examples and tests.
+- [smart-support-auto-reply](https://github.com/scotxii-commits/smart-support-auto-reply) — Python rule-based support reply triage prototype, using synthetic data and tests.
+- [ads-credit-risk-checker](https://github.com/scotxii-commits/ads-credit-risk-checker) — Python defensive prototype for ad-account credit-risk scoring, using synthetic data and tests.
+- [automated-reporting-tool](https://github.com/scotxii-commits/automated-reporting-tool) — Python reporting automation with synthetic data, charts, and tests.
+- [excel-csv-automation](https://github.com/scotxii-commits/excel-csv-automation) — Python/CSV cleaning and monthly summary prototype, using synthetic data.
+- [expense-tracker-web](https://github.com/scotxii-commits/expense-tracker-web) — HTML/CSS/JavaScript expense tracker demo using browser local storage.
 
-- [excel-cleanup-samples](https://github.com/scotxii-commits/excel-cleanup-samples) — Excel/data cleanup samples
-- [arabic-english-samples](https://github.com/scotxii-commits/arabic-english-samples) — Arabic–English samples
-- [cpp-grade-manager](https://github.com/scotxii-commits/cpp-grade-manager) — a C++ learning project
-- [batch-image-resizer](https://github.com/scotxii-commits/batch-image-resizer) — a batch image-resizing utility
-- [file-integrity-scanner](https://github.com/scotxii-commits/file-integrity-scanner) — a file-integrity scanning utility
-
-The sample data and examples in these projects are self-made for learning and demonstration.
+These are learning and demonstration projects. Where sample or synthetic data is used, it is labelled as such in the project; no client data is included.
 
 ## Links
 
-- LinkedIn: https://www.linkedin.com/in/mohammed-abdelsalam-10674036b
+- LinkedIn: https://www.linkedin.com/in/ahmed-al-qawaqza-10674036b/
 - GitHub: https://github.com/scotxii-commits
